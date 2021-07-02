@@ -6,3 +6,5 @@
 
 [3. Security & User Access Considerations](https://github.com/cortex-genetica-ai/cyrus/wiki/3.-Security-&-User-Access-Considerations)
 
+[4. Security/User Set-up](https://github.com/cortex-genetica-ai/cyrus/wiki/4.-Security-User-Set-up)
+
