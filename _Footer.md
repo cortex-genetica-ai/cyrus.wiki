@@ -1,1 +1,1 @@
-Intelligen solutions with machine intelligence
+## Intelligent Solutions + Machine Intelligence
