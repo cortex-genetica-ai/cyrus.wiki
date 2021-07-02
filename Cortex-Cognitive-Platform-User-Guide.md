@@ -8,3 +8,5 @@
 
 [4. Security/User Set-up](https://github.com/cortex-genetica-ai/cyrus/wiki/4.-Security-User-Set-up)
 
+[5. Login](https://github.com/cortex-genetica-ai/cyrus/wiki/5.-Login)
+
