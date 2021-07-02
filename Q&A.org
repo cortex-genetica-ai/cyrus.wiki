@@ -1,2 +1,3 @@
 ** Frequently Asked Questions
 
+[[https://github.com/cortex-genetica-ai/cyrus/wiki/What-is-Genetica's-Cortex-Cognitive-Platform%C2%A9%3F][What is Genetica's Cortex Cognitive Platform]]
