@@ -9,3 +9,4 @@
 
 
 ### Table of Contents
+[Frequently Asked Questions](https://github.com/cortex-genetica-ai/cyrus/wiki/Q&A)
