@@ -10,3 +10,5 @@
 
 ### Table of Contents
 [Frequently Asked Questions](https://github.com/cortex-genetica-ai/cyrus/wiki/Q&A)
+
+[Cortex Cognitive Platform User Guide](https://github.com/cortex-genetica-ai/cyrus/wiki/Cortex-Cognitive-Platform-User-Guide)
