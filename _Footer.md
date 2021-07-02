@@ -1,1 +1,1 @@
-_##                                             Intelligent Solutions + Machine Intelligence_
+_##                                             Intelligent Solutions + Machine Intelligence
