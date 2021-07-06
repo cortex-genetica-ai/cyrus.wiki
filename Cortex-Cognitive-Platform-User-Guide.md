@@ -16,3 +16,5 @@
 
 [8. Workspace Overview](https://github.com/cortex-genetica-ai/cyrus/wiki/8.-Workspace-Overview)
 
+[9. Create a workspace - Giving others Access to your Workspace](https://github.com/cortex-genetica-ai/cyrus/wiki/9.--Create-a-Workspace)
+
