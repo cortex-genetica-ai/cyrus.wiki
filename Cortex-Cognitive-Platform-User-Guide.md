@@ -14,9 +14,9 @@
 
 [7. Home Page](https://github.com/cortex-genetica-ai/cyrus/wiki/7.-HomePage)
 
-[8. Workspace Overview](https://github.com/cortex-genetica-ai/cyrus/wiki/8.-Workspace-Overview)
+[8. Workspace: Overview](https://github.com/cortex-genetica-ai/cyrus/wiki/8.-Workspace-Overview)
 
-[9. Create a workspace - Giving others Access to your Workspace](https://github.com/cortex-genetica-ai/cyrus/wiki/9.--Create-a-Workspace)
+[9. Workspace: Creating a new workspace - Giving others Access to your Workspace](https://github.com/cortex-genetica-ai/cyrus/wiki/9.--Create-a-Workspace)
 
-[10. Dataset Overview & Loading-Data](https://github.com/cortex-genetica-ai/cyrus/wiki/10.-Dataset-Overview-&-Loading-Data)
+[10. Dataset: Overview & Loading-Data](https://github.com/cortex-genetica-ai/cyrus/wiki/10.-Dataset-Overview-&-Loading-Data)
 
