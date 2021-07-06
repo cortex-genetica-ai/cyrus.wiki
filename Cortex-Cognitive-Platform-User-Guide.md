@@ -10,5 +10,7 @@
 
 [5. Login](https://github.com/cortex-genetica-ai/cyrus/wiki/5.-Login)
 
-[6. Home Page](https://github.com/cortex-genetica-ai/cyrus/wiki/6.-HomePage)
+
+
+[7. Home Page](https://github.com/cortex-genetica-ai/cyrus/wiki/7.-HomePage)
 
