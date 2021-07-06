@@ -11,3 +11,6 @@ After all, details are entered, click on the 'Import' button to load the data fi
 Once the data file is loaded, a new Dataset card will appear on the Dataset Canvas.
  
 By clicking on the menu icon in the bottom right hand of the Dataset Card, A user has various options available to analyze, explore or modify the Dataset to provide more accurate models.
+
+[Back to ToC](https://github.com/cortex-genetica-ai/cyrus/wiki/Cortex-Cognitive-Platform-User-Guide)
+
