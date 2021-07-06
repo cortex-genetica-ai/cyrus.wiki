@@ -14,3 +14,5 @@
 
 [7. Home Page](https://github.com/cortex-genetica-ai/cyrus/wiki/7.-HomePage)
 
+[8. Workspace Overview](https://github.com/cortex-genetica-ai/cyrus/wiki/8.-Workspace-Overview)
+
