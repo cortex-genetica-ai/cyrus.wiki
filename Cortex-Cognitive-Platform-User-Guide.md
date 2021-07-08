@@ -20,6 +20,6 @@
 
 [10. Dataset: Overview & Loading-Data](https://github.com/cortex-genetica-ai/cyrus/wiki/10.-Dataset-Overview-&-Loading-Data)
 
-[11.-Datasets: Transform Modifying datasets](https://github.com/cortex-genetica-ai/cyrus/wiki/11.-Datasets:-Transform---Modifying-datasets)
+[11. Datasets: Transform Modifying datasets](https://github.com/cortex-genetica-ai/cyrus/wiki/11.-Datasets:-Transform---Modifying-datasets)
 
 
