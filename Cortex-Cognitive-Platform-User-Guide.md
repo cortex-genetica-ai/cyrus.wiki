@@ -28,7 +28,7 @@
 
 [14. Datamart: Generating a New Dataset](https://github.com/cortex-genetica-ai/cyrus/wiki/14.-Datamarts:-Generating-a-New-Dataset)
 
-[15. Predictor Models: Overview](https://github.com/cortex-genetica-ai/cyrus/wiki/15.-Predictor-Modules:-Overview)
+[15. Predictor Models: Overview](https://github.com/cortex-genetica-ai/cyrus/wiki/15.-Predictor-Models:-Overview)
 
 [16. Predictor Models: Deepnets](https://github.com/cortex-genetica-ai/cyrus/wiki/16.-Predictor-Models:-Deepnets)
 
