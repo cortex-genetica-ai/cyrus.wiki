@@ -30,7 +30,7 @@
 
 [15. Predictor Models: Overview](https://github.com/cortex-genetica-ai/cyrus/wiki/15.-Predictor-Modules:-Overview)
 
-[16 Predictor Models: Deepnets](https://github.com/cortex-genetica-ai/cyrus/wiki/16.-Predictor-Models:-Deepnets)
+[16. Predictor Models: Deepnets](https://github.com/cortex-genetica-ai/cyrus/wiki/16.-Predictor-Models:-Deepnets)
 
 [17. Predictor Models: Deepforecaster](https://github.com/cortex-genetica-ai/cyrus/wiki/17.-Predictor-Models:-Deepforecaster)
 
