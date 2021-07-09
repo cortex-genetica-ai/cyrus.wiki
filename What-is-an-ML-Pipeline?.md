@@ -12,3 +12,6 @@ There are:
 
 
 An ML pipeline also involves splitting up your machine learning workflows into independent, reusable, modular parts that can then be pipelined together to create models. This process makes building models more efficient and simplified, cutting out redundant work.
+
+
+[Q&A Home](https://github.com/cortex-genetica-ai/cyrus/wiki/Q&A)
