@@ -22,7 +22,7 @@
 
 [11. Datasets: Transform Modifying datasets](https://github.com/cortex-genetica-ai/cyrus/wiki/11.-Datasets:-Transform---Modifying-datasets)
 
-[12. Datasets: Explore (Visualizations) Analyze Export GridFS Delete About](https://github.com/cortex-genetica-ai/cyrus/wiki/12.--Datasets:-Explore-(Visualizations)---Analyze---Export---GridFS---Delete---About)
+[12. Datasets: Explore (Visualizations), Analyze, Export, GridFS, Delete, About](https://github.com/cortex-genetica-ai/cyrus/wiki/12.--Datasets:-Explore-(Visualizations)---Analyze---Export---GridFS---Delete---About)
 
 [13. Datamart:  Creating a new Datamart](https://github.com/cortex-genetica-ai/cyrus/wiki/13.--Datamart:-Creating-a-new-Datamart)
 
