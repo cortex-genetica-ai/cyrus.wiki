@@ -5,3 +5,5 @@ Another way of looking at this is that an algorithm is implemented in a program 
 A model is then used as the deployment entity which takes any input in the future and produces an output prediction.
 
 So Algorithm in machine learning is used to produce an output deployable executable Model, which can be used in the future to predict values.
+
+[Q&A Home](https://github.com/cortex-genetica-ai/cyrus/wiki/Q&A)
