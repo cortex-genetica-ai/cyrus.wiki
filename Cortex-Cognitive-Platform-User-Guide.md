@@ -42,3 +42,5 @@
 
 [21. Auto Encoder](https://github.com/cortex-genetica-ai/cyrus/wiki/21.-Auto-Encoder)
 
+[22. Guards & Guardian](https://github.com/cortex-genetica-ai/cyrus/wiki/22.-Guards)
+
