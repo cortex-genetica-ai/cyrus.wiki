@@ -10,3 +10,5 @@ Cortex delivers:
 * Multiple standard access protocols - REST and message queue (MQTT), FHIR, Open API
 * Self-generating documentations and client access SDK
 * Cortex can be hosted on any cloud computing environment, whether in-house, Microsoft Azure, AWS, or any other cloud computing provider.
+
+[Q&A Home]([Q&A Home](https://github.com/cortex-genetica-ai/cyrus/wiki/Q&A))
