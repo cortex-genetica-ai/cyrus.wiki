@@ -36,7 +36,7 @@
 
 [18. Predictor Models: BoostedTrees](https://github.com/cortex-genetica-ai/cyrus/wiki/18.-Predictor-Models:-BoostedTrees)
 
-
+[19. Predictor Models: Survival Analysis](https://github.com/cortex-genetica-ai/cyrus/wiki/19.-Predictor-Models:-Survival-Analysis)
 
 [20. Predictor Models: Training & Deploying a completed model](https://github.com/cortex-genetica-ai/cyrus/wiki/20.-Predictor-Models:-Training-&-Deploying-a-completed-model)
 
