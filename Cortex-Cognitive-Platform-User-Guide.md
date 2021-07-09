@@ -40,3 +40,5 @@
 
 [20. Predictor Models: Training & Deploying a completed model](https://github.com/cortex-genetica-ai/cyrus/wiki/20.-Predictor-Models:-Training-&-Deploying-a-completed-model)
 
+[21. Auto Encoder](https://github.com/cortex-genetica-ai/cyrus/wiki/21.-Auto-Encoder)
+
