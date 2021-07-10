@@ -10,3 +10,6 @@
 
 [[https://github.com/cortex-genetica-ai/cyrus/wiki/What-environments-can-Cortex-be-hosted-on%3F][What environments can Cortex be hosted on?]]
 
+
+[[https://github.com/cortex-genetica-ai/cyrus/wiki][Home]]
+
