@@ -19,14 +19,6 @@ Video 2 Loading data _Datasets & Datamarts_ - https://youtu.be/6mlepSKCTnw
 
 Video 3 Building a Model _Deepnet & BoostedTrees_ - https://youtu.be/K47VoZBkTXo
 
-
-## Genetica Support Resources:
-Craig James        0420 979773       craig.james@genetica.ai
-
-Josh Pizzolato     0450 092303       joshua.pizzolato@genetica.ai
-
-Farhad Adar                          farhad.abar@genetica.ai
-
 www.genetica.ai
 
 [Home](https://github.com/cortex-genetica-ai/cyrus/wiki)
