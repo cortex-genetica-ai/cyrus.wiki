@@ -1,6 +1,8 @@
 # Welcome to the Cyrus - the official release from Genetica.AI
 
-### Genetica's Cortex Cognitive Platform© goes beyond current Enterprise AI capabilities. Cortex is a Cloud-based, end-to-end data driven and machine learning development and lifecycle management platform. Cortex is a platform for generating domain-specific enterprise-class scalable mobile and web applications with built-in services for AI/machine learning, IoT, data lakes, GIS, and data mining.
+### Genetica's Cortex Cognitive Platform© goes beyond current Enterprise AI capabilities. 
+
+Cortex is a Cloud-based, end-to-end data driven and machine learning development and lifecycle management platform. Cortex is a platform for generating domain-specific enterprise-class scalable mobile and web applications with built-in services for AI/machine learning, IoT, data lakes, GIS, and data mining.
 
 It empowers subject matter experts to:
 * rapidly implement **agent** based applications graphically, 
