@@ -18,7 +18,9 @@ If you have not received your User ID and Password please contact your Project T
 To assist you with your understanding of our Cortex platform we have put together three short training Videos
 
 Training Video One Overview / Accessing the Platform -  https://youtu.be/QIdz4gZpaII
+
 Training Video Two Loading Data / Building Datamarts- https://youtu.be/6mlepSKCTnw
+
 Training Video Three Building a Model (Deepnet & BoostedTrees - https://youtu.be/K47VoZBkTXo
 
 
