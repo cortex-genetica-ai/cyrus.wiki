@@ -19,11 +19,6 @@ The platform’s runtime environment is built for data-intensive, real-time appl
 
 The application state is distributed in a self-organizing cluster of nodes. Operations are done in parallel and asynchronously. The system as a whole is resilient when failures occur. Deployments are automated and predictable. Monitoring and telemetry are built-in for gaining insight into the system.
 
-**_Intelligent Solutions + Machine Intelligence!_**
-
-
-
-
 
 ### Table of Contents
 [Frequently Asked Questions](https://github.com/cortex-genetica-ai/cyrus/wiki/Q&A)
