@@ -25,5 +25,5 @@ The application state is distributed in a self-organizing cluster of nodes. Oper
 
 [Cortex Cognitive Platform User Guide](https://github.com/cortex-genetica-ai/cyrus/wiki/Cortex-Cognitive-Platform-User-Guide)
 
-[Cortex Data Lake User Manual](https://github.com/cortex-genetica-ai/cyrus/wiki/Cortex-Data-Lake-User-Manual)
+[Cortex Installation Manual](https://github.com/cortex-genetica-ai/cyrus/wiki/Cortex-Data-Lake-User-Manual)
 
