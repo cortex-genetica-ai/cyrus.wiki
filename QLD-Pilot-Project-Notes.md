@@ -25,4 +25,11 @@ Training Video Three Building a Model (Deepnet & BoostedTrees - https://youtu.be
 
 
 
+## Genetica Support Resources:
+Craig James        0420 979773      craig.james@genetica.ai
+Josh Pizzolato     0450 092303      joshua.pizzolato@genetica.ai
+Farhad Adar                         farhad.abar@genetica.ai
+
+Website:     www.genetica.ai
+
 
