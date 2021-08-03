@@ -1,1 +1,1 @@
-first sidebar
+Drag & Drop Your Thoughts to AI
