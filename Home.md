@@ -21,7 +21,7 @@ The application state is distributed in a self-organizing cluster of nodes. Oper
 
 
 ### Table of Contents
-[Frequently Asked Questions](https://github.com/cortex-genetica-ai/cyrus/wiki/Q&A)
+[Frequently Asked Questions](https://github.com/cortex-genetica-ai/cyrus/wiki/Frequently Asked Questions)
 
 [Cortex Cognitive Platform User Guide](https://github.com/cortex-genetica-ai/cyrus/wiki/Cortex-Cognitive-Platform-User-Guide)
 
