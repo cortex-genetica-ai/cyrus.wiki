@@ -1,6 +1,6 @@
 ## Table Of Contents
 
-[1. Introduction] ()
+[1. Introduction] (https://github.com/cortex-genetica-ai/cyrus/wiki/1.-Introduction)
 
 [2. Set-up Considerations](https://github.com/cortex-genetica-ai/cyrus/wiki/2.-Set-up-Considerations)
 
