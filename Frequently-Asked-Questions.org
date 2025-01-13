@@ -10,7 +10,7 @@
 
 [[https://github.com/cortex-genetica-ai/cyrus/wiki/AI Agents versus Robotic Process Automation (RPA)%3F][AI Agents versus Robotic Process Automation (RPA)]]
 
-[[https://github.com/cortex-genetica-ai/cyrus/wiki/AI Agents versus Robotic Process Automation (RPA)%3F][What are the six core tenants of Ethical AI]]
+[[https://github.com/cortex-genetica-ai/cyrus/wiki/What are the six core tenants of Ethical AI%3F][What are the six core tenants of Ethical AI]]
 
 
 [[https://github.com/cortex-genetica-ai/cyrus/wiki][Home]]
