@@ -1,6 +1,6 @@
 ** Frequently Asked Questions
 
-[[https://github.com/cortex-genetica-ai/cyrus/wiki/What-is-Genetica's-Cortex-Cognitive-Platform%C2%A9%3F][What is Genetica's Cortex Cognitive Platform?]]
+[[https://github.com/cortex-genetica-ai/cyrus/wiki/What-is-Genetica's-Cortex-Cognitive-Platform%C2%A9%3F][What is Genetica's Cortex Cognitive AI Platform?]]
 
 [[https://github.com/cortex-genetica-ai/cyrus/wiki/What-is-an-ML-Pipeline%3F][What is an ML Pipeline?]]
 
