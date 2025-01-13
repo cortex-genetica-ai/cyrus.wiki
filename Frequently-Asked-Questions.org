@@ -10,6 +10,8 @@
 
 [[https://github.com/cortex-genetica-ai/cyrus/wiki/What-environments-can-Cortex-be-hosted-on%3F][What environments can Cortex be hosted on?]]
 
+[[https://github.com/cortex-genetica-ai/cyrus/wiki/What-is-the-difference-between-Algorithm-and-Model-in-Machine-Learning%3F][
+AI Agents versus Robotic Process Automation (RPA)]]
 
 [[https://github.com/cortex-genetica-ai/cyrus/wiki][Home]]
 
