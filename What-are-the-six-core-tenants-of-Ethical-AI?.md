@@ -10,9 +10,8 @@ The six core tenets of Ethical AI often emphasize fairness, accountability, and 
 
 **Safety and Security:** AI systems should be designed to operate safely and securely, avoiding harm to individuals or society. Security measures must protect against misuse, cyberattacks, or unintended consequences.
 
-
-[Back to Q&A Home](https://github.com/cortex-genetica-ai/cyrus/wiki/Frequently-Asked-Questions)
-
 **Beneficence and Non-Maleficence:** AI should be used to benefit humanity and society at large. This means avoiding harmful uses, ensuring that AI does not cause physical or psychological harm, and prioritizing human well-being in its applications.
 
 These principles help ensure that AI is developed and deployed in a manner that is ethical, safe, and beneficial to all.
+
+[Back to Q&A Home](https://github.com/cortex-genetica-ai/cyrus/wiki/Frequently-Asked-Questions)
