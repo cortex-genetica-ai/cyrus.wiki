@@ -2,7 +2,7 @@ The six core tenets of Ethical AI often emphasize fairness, accountability, and 
 
 **Fairness and Non-Discrimination:** AI systems should treat all users equitably and avoid biases that could lead to discrimination based on race, gender, age, or other protected attributes. Ensuring data and algorithms are designed to prevent bias is key to fairness.
 
-**Transparency and Explainability: ** AI systems should be transparent in their operation and decision-making processes. This involves ensuring that AI decisions are understandable and explainable to users, regulators, and stakeholders.
+**Transparency and Explainability:** AI systems should be transparent in their operation and decision-making processes. This involves ensuring that AI decisions are understandable and explainable to users, regulators, and stakeholders.
 
 **Accountability and Responsibility:** Developers and organizations must take responsibility for the impact of their AI systems. This includes being accountable for AI's actions and ensuring appropriate oversight mechanisms are in place to address errors or misuse.
 
