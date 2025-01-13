@@ -6,7 +6,7 @@ The six core tenets of Ethical AI often emphasize fairness, accountability, and 
 
 **Accountability and Responsibility:** Developers and organizations must take responsibility for the impact of their AI systems. This includes being accountable for AI's actions and ensuring appropriate oversight mechanisms are in place to address errors or misuse.
 
-****Privacy and Data Protection:** AI systems should respect user privacy and safeguard personal data. Compliance with data protection laws (such as GDPR) is crucial, and users should have control over how their data is collected, used, and shared.
+**Privacy and Data Protection:** AI systems should respect user privacy and safeguard personal data. Compliance with data protection laws (such as GDPR) is crucial, and users should have control over how their data is collected, used, and shared.
 
 **Safety and Security:** AI systems should be designed to operate safely and securely, avoiding harm to individuals or society. Security measures must protect against misuse, cyberattacks, or unintended consequences.
 
