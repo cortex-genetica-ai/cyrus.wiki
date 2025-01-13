@@ -1,0 +1,5 @@
+AGI stands for Artificial General Intelligence, the term relates to a type of artificial intelligence that possesses the ability to understand, learn, and apply knowledge across a broad range of tasks at a level comparable to that of a human being. Unlike narrow or specialized AI, which is designed for specific tasks like image recognition or language translation, AGI aims to exhibit general cognitive abilities similar to those found in humans.
+
+An AGI system would be capable of performing diverse intellectual tasks, adapting to new situations, and learning from experience in a way that goes beyond the capabilities of current AI systems. Achieving AGI is often considered a significant milestone in the field of artificial intelligence, as it implies creating machines that can demonstrate a level of intelligence and problem-solving skills comparable to a human across various domains. 
+
+It's important to note that despite the hype, AGI has not been realized, and the development of such advanced intelligence remains a goal for the future.
