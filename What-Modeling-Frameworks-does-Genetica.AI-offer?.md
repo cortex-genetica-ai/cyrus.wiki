@@ -27,5 +27,5 @@ Survival analysis is used to analyze data in which the time until the event is o
 
 Survival analysis attempts to answer specific questions, such as the proportion of a population that will survive past a certain time? Of those that survive, at what rate will they die or fail? Can multiple causes of death or failure be taken into account? How do particular circumstances or characteristics increase or decrease the probability of survival?
 
-[Q&A Home](https://github.com/cortex-genetica-ai/cyrus/wiki/Q&A)
+[Back to Q&A Home](https://github.com/cortex-genetica-ai/cyrus/wiki/Frequently-Asked-Questions)
 
