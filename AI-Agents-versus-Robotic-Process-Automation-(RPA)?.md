@@ -6,3 +6,5 @@ Meanwhile, robotic process automation (RPA) is a technology that automates repet
 In summary, AI agents' primary function is to deliver intelligent decision-making, while RPAs focus on automating repetitive tasks. AI agents work in a dynamic environment, whereas RPAs operate in a structured environment.
 
 
+[Back to Q&A Home](https://github.com/cortex-genetica-ai/cyrus/wiki/Frequently-Asked-Questions)
+
