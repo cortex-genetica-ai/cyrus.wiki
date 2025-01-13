@@ -18,6 +18,7 @@
 
 [[https://github.com/cortex-genetica-ai/cyrus/wiki/Many AI projects Fail - What factors contribute to AI project failure%3F][Many AI projects fail - What factors contribute to AI project failure?]]
 
+[[https://github.com/cortex-genetica-ai/cyrus/wiki/What is meant by Data Bias%3F][What is meant by Data Bias?]]
 
 [[https://github.com/cortex-genetica-ai/cyrus/wiki][Home]]
 
