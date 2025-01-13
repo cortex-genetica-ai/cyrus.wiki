@@ -14,7 +14,7 @@
 
 [[https://github.com/cortex-genetica-ai/cyrus/wiki/What are the steps involved to ensure your data is fit for AI modeling%3F][What are the steps involved to ensure your data is fit for AI modeling?]]
 
-[[https://github.com/cortex-genetica-ai/cyrus/wiki/What is meant by Artificial General Intelligenc%3F][What is meant by Artificial General Intelligence (AGI)?]]
+[[https://github.com/cortex-genetica-ai/cyrus/wiki/What is meant by Artificial General Intelligence%3F][What is meant by Artificial General Intelligence (AGI)?]]
 
 [[https://github.com/cortex-genetica-ai/cyrus/wiki/Many AI projects Fail - What factors contribute to AI project failure%3F][Many AI projects fail - What factors contribute to AI project failure?]]
 
