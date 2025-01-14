@@ -2,48 +2,51 @@
 
 [1. Introduction](https://github.com/cortex-genetica-ai/cyrus/wiki/1.-Introduction)
 
-[2. Set-up Considerations](https://github.com/cortex-genetica-ai/cyrus/wiki/2.-Set-up-Considerations)
+[2. Technical Considerations](https://github.com/cortex-genetica-ai/cyrus/wiki/2.-Technical-Considerations)
 
-[3. Security & User Access Considerations](https://github.com/cortex-genetica-ai/cyrus/wiki/3.-Security-&-User-Access-Considerations)
+[3. Platform Overview](https://github.com/cortex-genetica-ai/cyrus/wiki/3.-Platform-Overview)
 
-[4. Security/User Set-up](https://github.com/cortex-genetica-ai/cyrus/wiki/4.-Security-User-Set-up)
+[4. Platform Login](https://github.com/cortex-genetica-ai/cyrus/wiki/4.-Platform-Login)
 
-[5. Login](https://github.com/cortex-genetica-ai/cyrus/wiki/5.-Login)
+[5. Workspace Overview](https://github.com/cortex-genetica-ai/cyrus/wiki/5.-Workspace-Overview)
 
-[6. Updating a User Profile](https://github.com/cortex-genetica-ai/cyrus/wiki/6.-Updating-User-Profile)
+[6. Create/ Deleting a Workspace](https://github.com/cortex-genetica-ai/cyrus/wiki/6.--Create-Deleting-a-Workspace)
 
-[7. Home Page](https://github.com/cortex-genetica-ai/cyrus/wiki/7.-HomePage)
+[7. Dataset Module](https://github.com/cortex-genetica-ai/cyrus/wiki/7.-Dataset-Module)
 
-[8. Workspace: Overview](https://github.com/cortex-genetica-ai/cyrus/wiki/8.-Workspace-Overview)
+[8. Datamart Module](https://github.com/cortex-genetica-ai/cyrus/wiki/8.-Datamart-Module)
 
-[9. Workspace: Creating a new workspace - Giving others Access to your Workspace](https://github.com/cortex-genetica-ai/cyrus/wiki/9.--Create-a-Workspace)
+[9. Machine Learning Modules](https://github.com/cortex-genetica-ai/cyrus/wiki/9.-Machine-Learning-Modules)
 
-[10. Dataset: Overview & Loading-Data](https://github.com/cortex-genetica-ai/cyrus/wiki/10.-Dataset-Overview-&-Loading-Data)
+[10.Auto Encoder](https://github.com/cortex-genetica-ai/cyrus/wiki/10.-Auto-Encoder)
 
-[11. Datasets: Transform Modifying datasets](https://github.com/cortex-genetica-ai/cyrus/wiki/11.-Datasets:-Transform---Modifying-datasets)
+[11. Detectors](https://github.com/cortex-genetica-ai/cyrus/wiki/11.-Detectors)
 
-[12. Datasets: Explore (Visualizations), Analyze, Export, GridFS, Delete, About](https://github.com/cortex-genetica-ai/cyrus/wiki/12.--Datasets:-Explore-(Visualizations)---Analyze---Export---GridFS---Delete---About)
+[12. Guardian](https://github.com/cortex-genetica-ai/cyrus/wiki/12.-Guardian)
 
-[13. Datamart:  Creating a new Datamart](https://github.com/cortex-genetica-ai/cyrus/wiki/13.--Datamart:-Creating-a-new-Datamart)
+[13. Graphiti](https://github.com/cortex-genetica-ai/cyrus/wiki/13.-Graphiti)
 
-[14. Datamart: Generating a New Dataset](https://github.com/cortex-genetica-ai/cyrus/wiki/14.-Datamarts:-Generating-a-New-Dataset)
+[14. Hubs](https://github.com/cortex-genetica-ai/cyrus/wiki/14.-Hubs)
 
-[15. Predictor Models: Overview](https://github.com/cortex-genetica-ai/cyrus/wiki/15.-Predictor-Models:-Overview)
+[15. Webcasts](https://github.com/cortex-genetica-ai/cyrus/wiki/15.-Webcasts)
 
-[16. Predictor Models: Deepnets](https://github.com/cortex-genetica-ai/cyrus/wiki/16.-Predictor-Models:-Deepnets)
+[16. Apps](https://github.com/cortex-genetica-ai/cyrus/wiki/16.-Apps)
 
-[17. Predictor Models: Deepforecaster](https://github.com/cortex-genetica-ai/cyrus/wiki/17.-Predictor-Models:-Deepforecaster)
+[17. Collectives](https://github.com/cortex-genetica-ai/cyrus/wiki/17.-Collectives)
 
-[18. Predictor Models: BoostedTrees](https://github.com/cortex-genetica-ai/cyrus/wiki/18.-Predictor-Models:-BoostedTrees)
+[18. Storage](https://github.com/cortex-genetica-ai/cyrus/wiki/18.-Storage)
 
-[19. Predictor Models: Survival Analysis](https://github.com/cortex-genetica-ai/cyrus/wiki/19.-Predictor-Models:-Survival-Analysis)
+[19. Settings](https://github.com/cortex-genetica-ai/cyrus/wiki/19.-Settings)
 
-[20. Predictor Models: Training & Deploying a completed model](https://github.com/cortex-genetica-ai/cyrus/wiki/20.-Predictor-Models:-Training-&-Deploying-a-completed-model)
+[Appendices A: Deepnet Layer Types](https://github.com/cortex-genetica-ai/cyrus/wiki/Appendices-A:-Deepnet-Layer-Types)
 
-[21. Auto Encoder](https://github.com/cortex-genetica-ai/cyrus/wiki/21.-Auto-Encoder)
+[Appendices B: Survival Analysis Layer Types](https://github.com/cortex-genetica-ai/cyrus/wiki/Appendix-B:-Survival-Analysis-Layer-Types)
 
-[22. Guards & Guardian](https://github.com/cortex-genetica-ai/cyrus/wiki/22.-Guards)
+[Appendices C: Guardian Adaptor Types](https://github.com/cortex-genetica-ai/cyrus/wiki/Appendix-C:-Guardian-Adaptor-Types)
 
+[Appendices D: Guardian Applicators](https://github.com/cortex-genetica-ai/cyrus/wiki/Appendix-D:-Guardian-Applicators)
+
+[Appendices E: Guarding Variable Types](https://github.com/cortex-genetica-ai/cyrus/wiki/Appendix-E:-Guarding-Variable-Types)
 
 [Home](https://github.com/cortex-genetica-ai/cyrus/wiki)
 
