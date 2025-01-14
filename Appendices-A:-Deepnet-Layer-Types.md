@@ -493,7 +493,7 @@ Significantly faster than standard implementations, but only available on GPUs.
 Not compatible with all configurations (e.g., custom initializers).
 
 
-_**Spatial Dropout Layers **_
+_**Spatial Dropout Layers**_
 
 Spatial Dropout is a regularization technique designed to prevent overfitting in convolutional neural networks by randomly dropping entire feature maps (rather than individual neurons). This approach ensures that adjacent pixels, which often have strong correlations, are treated together.
 
@@ -559,7 +559,7 @@ Interpretable Latent Space: Captures meaningful representations of input data.
 
 
 
-
+[Back to ToC](https://github.com/cortex-genetica-ai/cyrus/wiki/Cortex-Cognitive-Platform-User-Guide)
 
 
 
