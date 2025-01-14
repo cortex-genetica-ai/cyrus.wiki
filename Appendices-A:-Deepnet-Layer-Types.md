@@ -326,7 +326,7 @@ Pads 3D tensors (volumes) with zeros.
 
 Used for volumetric data processing.
 
-_**Locally Connected Layers **_
+_**Locally Connected Layers**_
 
 They are similar to convolutional layers, but unlike convolutional layers, they do not share weights across spatial locations. Each spatial position has its own set of learnable weights, making them useful for tasks where spatial invariance is not desirable.
 
@@ -344,7 +344,7 @@ Applies a 2D locally connected operation to the input, with unique weights for e
 It is typically used for Image data where spatial relationships vary locally, such as detecting features that differ in specific regions of the image.
 
 
-_**Noise Layers **_
+_**Noise Layers**_
 
 They are used to add randomness to a model during training. This regularization helps prevent overfitting and makes the model more robust to variations in data. Here’s a detailed look at the noise layers you mentioned:
 
@@ -373,7 +373,7 @@ Injects additive noise to the inputs during training, improving the model’s ro
 
 Used for augmenting data to improve generalization, particularly in cases where the data is noisy (e.g., sensor data).
 
-_**Pooling layers **_
+_**Pooling layers**_
 
 It is a type of operation commonly used in convolutional neural networks (CNNs) to reduce the spatial dimensions of feature maps, making computations more efficient and reducing the risk of overfitting. Here's an explanation of the pooling types listed:
 
@@ -408,7 +408,7 @@ Regular pooling operates on fixed window sizes, while global pooling considers t
 AveragePooling: Better for capturing general feature distribution. Whereas MaxPooling focuses on dominant features.
 
 
-_**Recurrent Layers **_
+_**Recurrent Layers**_
 
 Recurrent layers are specialized neural network layers designed for sequential data processing, such as time series, text, or audio. Here's an overview of the recurrent layers and cells listed:
 
