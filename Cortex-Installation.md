@@ -1,9 +1,6 @@
-Cortex Setup and Installation
-
 Genetica Cortex platform is a container based technology utilizing a MongoDB as its database. The following are the necessary steps for its deployment which entails configuring a mongodb account for its operation and pulling a docker instance from Docker's Hub  private repository.
 
-
-Cortex MongoDB Setup
+**Cortex MongoDB Setup**
 
 Cortex requires access to a MongoDB server. This documentation assumes you already have a fully functional MongoDB server with admin access privileges. MongoDB comes in various configuration from a single node to a multi node sharding system. For production environment, we recommend at least a two node system for fault tolerance. 
 
