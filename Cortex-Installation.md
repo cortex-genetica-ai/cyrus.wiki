@@ -144,5 +144,27 @@ docker run --network host -p <cortex.node.port>:<cortex.node.port> -e CORTEX_CON
 
 ```
 
+# Cortex Initialization
+
+On the first run, the **server** will connect to the database engine and check for the existence of the ```<cluster>@cortex``` database. If the database is not found, the system will initiate the **initialization phase**, during which it will **automatically import and build** Cortex’s internal schema, along with all its microservices and APIs.
+
+# Initialization Phase Considerations:
+
+* The **cluster should be started with only one instance** to **prevent conflicts** during the database setup process.
+* This phase typically lasts a few minutes, depending on system resources and database size.
+* User logins will be disabled during initialization to ensure data integrity.
+
+### First Admin Login:
+Once the initialization phase is complete, you may log in to the server for the first time as an **administrator** using the following credentials to create user accounts.
+
+```
+username: cortex
+password: <cluster-password-in-the-config-file>
+```
+
+ 
+
+ 
+    
 
 
